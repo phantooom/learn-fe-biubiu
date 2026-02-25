@@ -1,0 +1,57 @@
+/* ============================================================ */
+/* 全局样式文件                                                    */
+/* ============================================================ */
+/* Tailwind CSS 的导入 - 它会注入所有工具类 */
+@import "tailwindcss";
+
+/*
+  💡 Tailwind CSS 速查：
+
+  布局类：
+  - flex / grid: 弹性/网格布局
+  - items-center: 垂直居中
+  - justify-between: 两端对齐
+  - gap-4: 子元素间距 1rem
+
+  尺寸类：
+  - w-full: 宽度100% | w-1/2: 50%
+  - h-16: 高度 4rem | h-screen: 屏幕高度
+  - max-w-7xl: 最大宽度
+
+  间距类：
+  - p-4: 内边距 1rem（四边）
+  - px-4: 左右内边距 | py-4: 上下内边距
+  - m-4: 外边距 | mt-4: 上外边距
+
+  文字类：
+  - text-lg: 字号大 | text-sm: 字号小
+  - font-bold: 加粗 | font-medium: 中等
+  - text-gray-600: 灰色文字 | text-blue-600: 蓝色
+
+  边框和圆角：
+  - rounded-lg: 圆角 | rounded-full: 全圆
+  - border: 边框 | border-gray-200: 灰色边框
+
+  响应式前缀：
+  - sm: 640px以上生效
+  - md: 768px以上生效
+  - lg: 1024px以上生效
+  例: "text-sm md:text-base lg:text-lg" 不同屏幕不同字号
+
+  状态前缀：
+  - hover: 悬停时
+  - focus: 聚焦时
+  - disabled: 禁用时
+  例: "hover:bg-blue-700 focus:ring-2"
+*/
+
+/* 自定义全局样式（通常很少需要，Tailwind 已经覆盖大部分场景） */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
